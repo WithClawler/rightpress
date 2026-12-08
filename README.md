@@ -10,7 +10,7 @@ Mouse button actions and external-keyboard shortcuts for **Android 14+**.
 
 **Earlier internal test: 0.6.1-beta.1 (9).** The [test invitation](https://play.google.com/apps/internaltest/4701300851549043962) was limited to five registered accounts and used the temporary name `io.github.doctor_clawler.rightpress (unreviewed)`.
 
-**Latest GitHub APK beta: 0.6.0-beta.1.** [Release page](https://github.com/WithClawler/rightpress/releases/tag/v0.6.0-beta.1). Official beta APKs are attached to releases marked **Pre-release**.
+**GitHub APK betas are retired.** Install RightPress from Google Play.
 
 [한국어](README.ko.md) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md) · [Languages](LOCALIZATION.md) · [Contributing](CONTRIBUTING.md)
 
@@ -58,13 +58,12 @@ The earlier internal test was limited to five registered testers and was not an 
 
 A reported Play download failure on a Galaxy Tab A9 running Android 16 remains unresolved. Play showing an app as installed on the web does not verify its presence or launch on that device. The separate Android 16 emulator check installed a Play-signed APK through ADB; it did not verify a Play download or the main app screen because the Play licensing check redirected to the signed-out store.
 
-### GitHub APK
+### Setup
 
-1. Download the APK from [Releases](https://github.com/WithClawler/rightpress/releases/tag/v0.6.0-beta.1). Actions artifacts are development builds, not the signed beta.
-2. Install it on Android 14 or later. Allow installation from your download app if Android asks.
-3. Open RightPress → `Enable accessibility service`, read the accessibility disclosure and agree if you want to use the service.
-4. Open Android accessibility settings from the app and enable **RightPress input helper**.
-5. Return to RightPress and configure the `Mouse` and `Keyboard` tabs.
+1. Install RightPress from [Google Play](https://play.google.com/store/apps/details?id=io.github.doctor_clawler.rightpress) on Android 14 or later. Actions artifacts are development debug builds.
+2. Open RightPress → `Enable accessibility service`, read the accessibility disclosure and agree if you want to use the service.
+3. Open Android accessibility settings from the app and enable **RightPress input helper**.
+4. Return to RightPress and configure the `Mouse` and `Keyboard` tabs.
 
 Android can restrict accessibility for sideloaded apps. If necessary, open Android **App info → More → Allow restricted settings**, but only for an APK whose source you trust. Menu names vary by device.
 

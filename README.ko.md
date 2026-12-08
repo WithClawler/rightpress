@@ -6,7 +6,7 @@
 - Google Play 정식 출시: **1.0.2 (12)**. [스토어에서 설치](https://play.google.com/store/apps/details?id=io.github.doctor_clawler.rightpress). Console 출시 시각은 2026-11-04 21:44 KST이며 테스트 참여 없이 공개 스토어에서 설치 가능. [출시 기록](docs/play-production-release.md).
 - 접근성 설정 개선: 31개 로캘에 별도 설정 경로 안내를 추가하고 지원하는 Android 설정 화면의 목록 스크롤·강조 힌트를 유지했다. 제출 ID 2는 프로덕션 100% 출시 상태이며, 2026-11-05 Console과 한국·미국 공개 스토어를 재확인했다.
 - 이전 내부 테스트 기록: **0.6.1-beta.1 (9)**. [테스트 참여 링크](https://play.google.com/apps/internaltest/4701300851549043962)는 등록 계정 5개 대상. 당시 임시 표시명은 `io.github.doctor_clawler.rightpress (unreviewed)`.
-- GitHub APK 베타: **0.6.0-beta.1**. [출시 페이지](https://github.com/WithClawler/rightpress/releases/tag/v0.6.0-beta.1)에서 다운로드.
+- GitHub APK 베타 배포는 종료. Google Play에서 설치.
 - 앱 표시 언어: **30개 언어·31개 로캘**. 중국어 간체·번체 포함.
 
 [English](README.md) · [개인정보 안내](PRIVACY.md) · [변경 기록](CHANGELOG.md) · [언어 지원](LOCALIZATION.md) · [기여 안내](CONTRIBUTING.md)
@@ -55,13 +55,12 @@
 
 Galaxy Tab A9(Android 16)의 Play 다운로드 실패는 원인 미확정. Play 웹의 ‘이미 설치됨’ 표시는 기기 내 앱 존재·실행 확인과 별개. 별도 Android 16 에뮬레이터에서는 Play 서명 APK를 ADB로 설치했으나, Play 다운로드를 검증한 것은 아님. 로그인되지 않은 Play 스토어로 라이선스 확인이 이어져 앱 첫 화면 실행도 검증하지 못함.
 
-### GitHub APK
+### 설치 후 설정
 
-1. [Releases](https://github.com/WithClawler/rightpress/releases/tag/v0.6.0-beta.1)에서 APK 다운로드. Actions 산출물은 개발용 debug 빌드.
-2. Android 14 이상 기기에 설치. 필요 시 다운로드 앱의 외부 앱 설치 허용.
-3. RightPress 실행 → `접근성 서비스 켜기` → 사용 안내 확인 → 동의.
-4. 앱에서 Android 접근성 설정 열기 → **RightPress 입력 도우미** 켜기.
-5. 앱 복귀 → `마우스`·`키보드` 탭 설정.
+1. Android 14 이상 기기에서 [Google Play](https://play.google.com/store/apps/details?id=io.github.doctor_clawler.rightpress)로 설치. Actions 산출물은 개발용 debug 빌드.
+2. RightPress 실행 → `접근성 서비스 켜기` → 사용 안내 확인 → 동의.
+3. 앱에서 Android 접근성 설정 열기 → **RightPress 입력 도우미** 켜기.
+4. 앱 복귀 → `마우스`·`키보드` 탭 설정.
 
 외부 설치 앱의 접근성이 제한된 경우: 신뢰하는 APK에 한해 Android **앱 정보 → 더보기 → 제한된 설정 허용**. 메뉴 이름은 기기별 차이 있음.
 

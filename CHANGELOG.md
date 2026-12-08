@@ -55,7 +55,7 @@ The Console initially reported the release as available to internal testers and 
 - Keep the selected language after accessibility service reconnection and size the overlay stop control for translated text and screen readers.
 - Keep the public package, release signing key, saved shortcuts and action identifiers unchanged. The signed APK updates the official 0.5.0 beta in place.
 
-Translations are an initial beta and have not received native-speaker review. The market-based language selection is not a measured user ranking. See [LOCALIZATION.md](LOCALIZATION.md) for coverage and contribution steps; the [release page](https://github.com/WithClawler/rightpress/releases/tag/v0.6.0-beta.1) records build-specific verification and APK size when published.
+Translations are an initial beta and have not received native-speaker review. The market-based language selection is not a measured user ranking. See [LOCALIZATION.md](LOCALIZATION.md) for coverage and contribution steps. GitHub beta releases have since been retired in favor of Google Play.
 
 ## 0.5.0-beta.1
 

@@ -4,7 +4,7 @@
 
 이전 Play 내부 테스트 기록: **`0.6.1-beta.1` / versionCode `9`**. 2026-10-27 01:57 KST에 Console의 **내부 테스터에게 제공됨** 상태와 **검토되지 않음** 표시를 확인했다.
 
-[Google Play 테스트 참여](https://play.google.com/apps/internaltest/4701300851549043962). 당시 기존 `Stack Rush App Tester Beta` 목록의 등록 계정 5개를 대상으로 배포했다. GitHub APK의 최신 공개 버전은 [0.6.0-beta.1](https://github.com/WithClawler/rightpress/releases/tag/v0.6.0-beta.1)이다.
+[Google Play 테스트 참여](https://play.google.com/apps/internaltest/4701300851549043962). 당시 기존 `Stack Rush App Tester Beta` 목록의 등록 계정 5개를 대상으로 배포했다. GitHub APK 베타 배포는 종료했고 설치는 Google Play로 안내한다.
 
 정식 **1.0.0 (10)**은 2026-11-04 14:43 KST에 Console **출시됨**으로 확인됐다. [공개 스토어](https://play.google.com/store/apps/details?id=io.github.doctor_clawler.rightpress)에서 테스트 참여 없이 설치할 수 있다. [출시 기록](play-production-release.md)을 참조한다.
 
