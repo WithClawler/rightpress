@@ -41,7 +41,7 @@ AAB: `app/build/outputs/bundle/release/app-release.aab`.
 
 ## API 업로드
 
-Play Developer API로 테스트 트랙 업로드를 자동화한다. 서비스 계정은 `play-publisher@mib-support-mail-20261022.iam.gserviceaccount.com`(MIB Operations 프로젝트)이고, 키는 저장소 밖 `~/.config/works/google-play/play-publisher.json`(0600)에 둔다. Play Console의 **사용자 및 권한**에서 이 계정을 RightPress 앱에 한정해 초대해야 동작한다.
+Play Developer API로 테스트 트랙 업로드를 자동화한다. Play 게시용 서비스 계정을 쓰며, 계정 이메일과 Cloud 프로젝트는 공개 저장소에 적지 않는다. 키는 저장소 밖 `~/.config/works/google-play/play-publisher.json`(0600)에 두거나 `GOOGLE_PLAY_SERVICE_ACCOUNT_JSON`으로 지정한다. Play Console의 **사용자 및 권한**에서 이 계정을 RightPress 앱에 한정해 초대해야 동작한다. `check` 명령이 실제 계정 이메일을 출력한다.
 
 2026-11-05 `check`는 여전히 `403 The caller does not have permission`을 반환했다. API 자동 배포 권한은 미구성이지만 1.0.2의 정식 출시는 완료됐다. 이번 인계에서는 기존 로그인 Chrome으로 출시 상태를 확인했으며 서비스 계정 권한을 추가하지 않았다. 이전 1.0.1 배포를 위한 초대 요청은 현재 공개본 설치에 필요하지 않다.
 

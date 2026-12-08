@@ -41,6 +41,8 @@ docs/*
 !docs/play-production-release.md
 
 # Added by _ops promote-thread
+# Local promotion marker: internal Slack thread and machine paths, never public.
+.ops/promoted-from.json
 .godot/
 .playwright-cli/
 .local/
