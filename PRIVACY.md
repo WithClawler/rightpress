@@ -1,6 +1,6 @@
 # RightPress privacy notice / 개인정보 안내
 
-Effective: 2026-11-04. Applies to RightPress 0.6.0-beta.1, 0.6.1-beta.1, 1.0.0 and 1.0.2. This revision adds the accessibility setup-guide release to version coverage; the app's data handling is unchanged.
+Effective: 2026-12-09. Applies to RightPress 0.6.0-beta.1, 0.6.1-beta.1, 1.0.0, 1.0.2 and 1.0.3. This revision adds 1.0.3, its local wheel-scroll setting and its Stop mouse notification to the notice; nothing is transmitted and the app's data handling is otherwise unchanged.
 
 ## English
 
@@ -18,9 +18,11 @@ Accessibility permission is broad. Android may expose information through this p
 
 ### What stays on the device
 
-RightPress saves mouse/keyboard on/off settings, the selected mouse action, long-press options, configured shortcut combinations/actions/target packages, and accessibility-consent state in private app preferences. It does not upload these settings. The application sets `allowBackup="false"` to disable Android cloud backup. Device-to-device transfer may still be controlled by Android and the device manufacturer.
+RightPress saves mouse/keyboard on/off settings, the selected mouse action, long-press options, the wheel scroll amount, configured shortcut combinations/actions/target packages, and accessibility-consent state in private app preferences. It does not upload these settings. The application sets `allowBackup="false"` to disable Android cloud backup. Device-to-device transfer may still be controlled by Android and the device manufacturer.
 
 Android’s per-app language system stores your language preference locally. It is managed separately from RightPress preferences, and RightPress does not upload it. Adding translations does not change the input or screen-data handling described above.
+
+While mouse conversion is active, version 1.0.3 shows a local Stop mouse notification. It asks once for Android's notification permission; the notification is created on the device, contains no screen or input content, and is not sent anywhere. If you decline, the in-app switch and Ctrl+Alt+R still stop mouse conversion.
 
 Technical failures may create messages in Android's local system log. The app does not deliberately log input text, screen contents or shortcut activity, and has no crash-report upload service. Android and the device manufacturer control their own system diagnostics.
 
@@ -44,14 +46,15 @@ This notice will be updated when the app's data handling changes.
 
 ## 한국어
 
-- 대상: RightPress 0.6.0-beta.1·0.6.1-beta.1·1.0.0·1.0.2. 적용일: 2026-11-04. 이번 갱신은 접근성 설정 경로 안내 버전을 적용 대상에 추가. 앱의 데이터 처리 방식은 동일.
+- 대상: RightPress 0.6.0-beta.1·0.6.1-beta.1·1.0.0·1.0.2·1.0.3. 적용일: 2026-12-09. 이번 갱신은 1.0.3의 휠 스크롤 설정 로컬 저장과 마우스 중지 알림을 안내에 추가. 외부 전송 없음, 그 밖의 데이터 처리 방식은 동일.
 - 계정·광고·분석 SDK·원격 서버·인터넷 권한 없음. 개발자에게 데이터 전송 없음.
 - 화면 접근성 정보: 요소 위치·계층·표시 상태·동작 확인에 사용. 요소 텍스트 읽기, 화면 내용 보관, 스크린샷 촬영 없음.
 - 포인터·터치 정보: 좌표·버튼·이동을 터치 제스처로 변환할 때 일시 사용.
 - 키보드 이벤트: 키 코드·보조키 상태를 단축키와 비교하고 누름·뗌 처리에 일시 사용. 입력 문장·비밀번호·키 입력 이력 저장 없음. 미등록 키는 원래대로 전달.
 - 단축키 입력 대기: 사용자가 시작했을 때 조합을 편집용으로 보관. 저장을 선택한 조합만 설정에 저장.
 - 앱 선택: 조회 가능한 실행 앱 이름 표시. 선택한 앱 패키지 식별자만 규칙에 저장. `QUERY_ALL_PACKAGES` 권한 없음.
-- 로컬 저장: 기능별 ON/OFF, 우클릭 동작, 길게 누르기 옵션, 단축키 조합·동작·대상 앱, 접근성 동의 상태.
+- 로컬 저장: 기능별 ON/OFF, 우클릭 동작, 길게 누르기 옵션, 휠 스크롤 양, 단축키 조합·동작·대상 앱, 접근성 동의 상태.
+- 알림(1.0.3): 마우스 변환 중 기기 안에서 만드는 마우스 중지 알림. 알림 권한을 한 번 요청. 화면·입력 내용 미포함, 외부 전송 없음. 거부해도 앱 스위치와 Ctrl+Alt+R로 중지 가능.
 - 앱 언어: Android 앱별 언어 시스템이 기기에 별도 저장. RightPress에서 업로드하지 않음. 번역 추가에 따른 입력·화면 데이터 처리 변경 없음.
 - 백업: `allowBackup="false"`로 Android 클라우드 백업 비활성화. 앱에서 설정을 업로드하지 않음. 기기 간 데이터 이전은 Android·기기 제조사에서 별도로 처리할 수 있음.
 - 오류: Android 로컬 시스템 로그에 기술적 오류 메시지가 남을 수 있음. 입력 내용·화면 내용·단축키 사용 이력을 의도적으로 기록하지 않으며 오류 보고 서버로 전송하지 않음. Android·기기 제조사 자체 진단은 각 시스템에서 관리.
