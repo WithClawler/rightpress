@@ -1,0 +1,55 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+.DS_Store
+
+# Private signing material and machine-local settings
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*signing*.json
+*signing*.properties
+.env
+.env.*
+env.*.local
+
+# Generated binaries and private verification history
+*.apk
+*.aab
+*.apks
+evidence/
+output/
+artifacts/
+qa/
+openspec/
+design-qa.md
+__pycache__/
+*.pyc
+
+# Only curated public screenshots and release guidance live in docs.
+docs/*
+!docs/images/
+!docs/google-play-testing.md
+!docs/store-listing.en.md
+!docs/store-listing.ko.md
+!docs/play-production-release.md
+
+# Added by _ops promote-thread
+# Local promotion marker: internal Slack thread and machine paths, never public.
+.ops/promoted-from.json
+.godot/
+.playwright-cli/
+.local/
+.internal/
+.kotlin/
+Library/
+Logs/
+UserSettings/
+input/
+node_modules/
